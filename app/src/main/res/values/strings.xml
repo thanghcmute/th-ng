@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Do_an_nha_thong_minh38</string>
+
+    <string name="status_loading">Trạng thái: Đang tải</string>
+    <string name="button_on">BẬT ĐÈN</string>
+    <string name="button_off">TẮT ĐÈN</string>
+
+    <string name="status_prefix">Trạng thái: %1$s</string>
+    <string name="status_error">Trạng thái: Lỗi đọc data</string>
+</resources>

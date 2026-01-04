@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "873852786125",
+    "firebase_url": "https://nhathongminh38hcmute-default-rtdb.firebaseio.com",
+    "project_id": "nhathongminh38hcmute",
+    "storage_bucket": "nhathongminh38hcmute.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873852786125:android:e84f1fab16f18549462084",
+        "android_client_info": {
+          "package_name": "nhathongminh.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXG9V_sIuQo5qa2IlhFFyQJ6IOSVCG-W8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
